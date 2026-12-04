@@ -237,6 +237,7 @@
   "AWS::CloudWatch::Dashboard": [
     "DashboardName"
   ],
+  "AWS::CloudWatch::OTelEnrichment": [],
   "AWS::CodeBuild::Project": [
     "Name"
   ],
@@ -869,6 +870,9 @@
   "AWS::Logs::MetricFilter": [
     "FilterName",
     "LogGroupName"
+  ],
+  "AWS::ObservabilityAdmin::TelemetryEnrichment": [
+    "Scope"
   ],
   "AWS::Organizations::Account": [],
   "AWS::Organizations::Organization": [],
