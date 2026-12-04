@@ -198,6 +198,10 @@ block is ever produced even when a request supplies `tools`.
 
 ## Behavior notes
 
+`TagResource`, `UntagResource` and `ListTagsForResource` take the ARN in their path as the
+model's `/tags/{resourceArn}` gives it, URL-encoded as the SDKs send it; an ARN whose `/` is not
+encoded is refused with `BadRequestException` ("Invalid resource ARN").
+
 `TagResource` requires a string-to-string `tags` map with at most 50 entries. Keys have
 1 to 128 characters and values 0 to 256, using the AgentCore tag character pattern.
 Missing or malformed maps and invalid entries return `ValidationException` without
